@@ -1,0 +1,60 @@
+## .NET Build Output
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+*.cache
+
+## Visual Studio
+.vs/
+*.vsidx
+*.vspscc
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Rider
+.idea/
+*.sln.iml
+
+## MNIST Data (büyük dosyalar - Git'e eklenmemeli)
+*.csv
+!README.md
+
+## Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]uild/
+[Bb]in/
+[Oo]bj/
+
+## NuGet
+*.nupkg
+*.snupkg
+packages/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+## User-specific files
+*.rsuser
+*.userosscache
+*.suo
+*.user
+*.userprefs
+
+## OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+## Temporary files
+*.tmp
+*.temp
+*.log
+*.swp
+*~
